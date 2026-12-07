@@ -4,6 +4,8 @@ Free worksheets a medical practice can use to check whether an AI tool it alread
 
 Each worksheet goes with an article that explains the method and the published research behind it. Use them, copy them, adapt them for your own practice or your clients. Credit is appreciated (see [LICENSE](LICENSE)).
 
+Worksheets for AI work outside medical practices live in a sister repo, [ai-implementation-worksheets](https://github.com/serious-ai/ai-implementation-worksheets).
+
 ## What's here
 
 | File | What it answers | Article |
