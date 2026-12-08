@@ -1,6 +1,6 @@
 # Did an AI pilot actually save money? A checklist
 
-A before-and-after audit for any AI tool a practice has piloted or bought, scribe or otherwise. The reasoning and a worked example from our own business are in [How Do You Tell Whether an AI Pilot Actually Saved Money?](https://seriousai.partners/how-do-you-tell-whether-an-ai-pilot-saved-money/)
+A before-and-after audit for any AI tool a practice has piloted or bought, scribe or otherwise. The reasoning and the sources behind it are in [How Do You Measure AI ROI and Tell Whether a Pilot Saved Money?](https://seriousai.partners/how-do-you-tell-whether-an-ai-pilot-saved-money/)
 
 ## 1. Find the before number
 

@@ -12,7 +12,7 @@ Worksheets for AI work outside medical practices live in a sister repo, [ai-impl
 | --- | --- | --- |
 | [scribe-payback-worksheet.xlsx](scribe-payback-worksheet.xlsx) | Did our AI scribe pay for itself, per clinician per month? | [Did Your AI Scribe Actually Pay for Itself?](https://seriousai.partners/did-your-ai-scribe-pay-for-itself/) |
 | [scribe-payback-worksheet.md](scribe-payback-worksheet.md) | The same worksheet with every line and formula written out, for anyone who wants to rebuild it in Google Sheets or check the math | Same |
-| [ai-pilot-audit.md](ai-pilot-audit.md) | Did an AI pilot actually save money? A before-and-after checklist that works for any tool, not only scribes | [How Do You Tell Whether an AI Pilot Actually Saved Money?](https://seriousai.partners/how-do-you-tell-whether-an-ai-pilot-saved-money/) |
+| [ai-pilot-audit.md](ai-pilot-audit.md) | Did an AI pilot actually save money? A before-and-after checklist that works for any tool, not only scribes | [How Do You Measure AI ROI and Tell Whether a Pilot Saved Money?](https://seriousai.partners/how-do-you-tell-whether-an-ai-pilot-saved-money/) |
 
 ## How to use the scribe worksheet
 
