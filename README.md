@@ -1,6 +1,6 @@
 # Practice AI payback worksheets
 
-Free worksheets a medical practice can use to check whether an AI tool it already pays for is earning its keep. Published by [Serious AI Partners](https://seriousai.partners/healthcare/), an enterprise AI implementation firm run by Chris Duff, M.D.
+Free worksheets a medical practice can use to check whether an AI tool it already pays for is earning its keep, and what its payers are doing to its claims. Published by [Serious AI Partners](https://seriousai.partners/healthcare/), an enterprise AI implementation firm run by Chris Duff, M.D.
 
 Each worksheet goes with an article that explains the method and the published research behind it. Use them, copy them, adapt them for your own practice or your clients. Credit is appreciated (see [LICENSE](LICENSE)).
 
@@ -13,6 +13,7 @@ Worksheets for AI work outside medical practices live in a sister repo, [ai-impl
 | [scribe-payback-worksheet.xlsx](scribe-payback-worksheet.xlsx) | Did our AI scribe pay for itself, per clinician per month? | [Did Your AI Scribe Actually Pay for Itself?](https://seriousai.partners/did-your-ai-scribe-pay-for-itself/) |
 | [scribe-payback-worksheet.md](scribe-payback-worksheet.md) | The same worksheet with every line and formula written out, for anyone who wants to rebuild it in Google Sheets or check the math | Same |
 | [ai-pilot-audit.md](ai-pilot-audit.md) | Did an AI pilot actually save money? A before-and-after checklist that works for any tool, not only scribes | [How Do You Measure AI ROI and Tell Whether a Pilot Saved Money?](https://seriousai.partners/how-do-you-tell-whether-an-ai-pilot-saved-money/) |
+| [payer-takeback-checklist.md](payer-takeback-checklist.md) | After a payer drops a prior authorization, which signs on the payment files show a late denial or a takeback? | [Can a Payer Deny or Recoup a Claim After Dropping Prior Authorization?](https://seriousai.partners/can-a-payer-deny-a-claim-after-removing-prior-authorization/) |
 
 ## How to use the scribe worksheet
 
