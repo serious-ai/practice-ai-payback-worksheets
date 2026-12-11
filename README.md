@@ -14,6 +14,7 @@ Worksheets for AI work outside medical practices live in a sister repo, [ai-impl
 | [scribe-payback-worksheet.md](scribe-payback-worksheet.md) | The same worksheet with every line and formula written out, for anyone who wants to rebuild it in Google Sheets or check the math | Same |
 | [ai-pilot-audit.md](ai-pilot-audit.md) | Did an AI pilot actually save money? A before-and-after checklist that works for any tool, not only scribes | [How Do You Measure AI ROI and Tell Whether a Pilot Saved Money?](https://seriousai.partners/how-do-you-tell-whether-an-ai-pilot-saved-money/) |
 | [payer-takeback-checklist.md](payer-takeback-checklist.md) | After a payer drops a prior authorization, which signs on the payment files show a late denial or a takeback? | [Can a Payer Deny or Recoup a Claim After Dropping Prior Authorization?](https://seriousai.partners/can-a-payer-deny-a-claim-after-removing-prior-authorization/) |
+| [baa-review-checklist.md](baa-review-checklist.md) | Before an AI vendor touches patient data, whose BAA do we sign, and which terms do we check either way? | [Should My AI Vendor Sign My BAA or Theirs?](https://seriousai.partners/should-my-ai-vendor-sign-my-baa-or-theirs/) |
 
 ## How to use the scribe worksheet
 
