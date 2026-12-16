@@ -22,7 +22,7 @@ A coding accuracy rate, also called an audit pass rate, is the share of audited 
 
 ## Starting points for the pass rate and the action
 
-These come from a 2022 AAPC guide to E/M pass rates by Stephani Scott, vice president of AAPC's audit services, which sells audits. They are examples, not a standard, and the guide says different audits should have different pass rates.
+These come from a 2022 AAPC guide to E/M pass rates by Stephani Scott, vice president of AAPC Services, whose audit services the guide promotes. They are examples, not a standard, and the guide says different audits should have different pass rates.
 
 | Score | Example action in the AAPC guide |
 | --- | --- |
@@ -31,7 +31,7 @@ These come from a 2022 AAPC guide to E/M pass rates by Stephani Scott, vice pres
 | 80% to 89% | Post-audit education and a re-audit in 90 days |
 | Three consecutive scores below 80% | Claims put on hold for 100% review |
 
-The same guide reports that most auditors on AAPC's forum use 80% for baseline audits, with several suggesting 90% for re-audits, and that the author most often sees 95% for at-risk audits.
+The same guide reports that most auditors on AAPC's forum use or favor 80% for baseline audits, with several suggesting 90% for re-audits, and that the author most often sees 95% for at-risk audits.
 
 ## How many charts
 
