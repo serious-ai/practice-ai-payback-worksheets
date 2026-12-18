@@ -16,6 +16,7 @@ Worksheets for AI work outside medical practices live in a sister repo, [ai-impl
 | [payer-takeback-checklist.md](payer-takeback-checklist.md) | After a payer drops a prior authorization, which signs on the payment files show a late denial or a takeback? | [Can a Payer Deny or Recoup a Claim After Dropping Prior Authorization?](https://seriousai.partners/can-a-payer-deny-a-claim-after-removing-prior-authorization/) |
 | [baa-review-checklist.md](baa-review-checklist.md) | Before an AI vendor touches patient data, whose BAA do we sign, and which terms do we check either way? | [Should My AI Vendor Sign My BAA or Theirs?](https://seriousai.partners/should-my-ai-vendor-sign-my-baa-or-theirs/) |
 | [provider-coding-accuracy-scorecard.md](provider-coding-accuracy-scorecard.md) | What's each provider's coding accuracy rate, which way do the errors run, and what happens below the pass rate? | [What's a Good Coding Accuracy Rate per Provider, and What Happens Below It?](https://seriousai.partners/whats-a-good-coding-accuracy-rate-per-provider/) |
+| [same-day-visit-cut-worksheet.md](same-day-visit-cut-worksheet.md) | What will Medicare's 2027 modifier 25 cut cost us, and did the first payments apply it correctly? | [What Does Medicare's 2027 Modifier 25 Cut Mean for My Practice?](https://seriousai.partners/what-does-the-2027-modifier-25-cut-mean-for-my-practice/) |
 
 ## How to use the scribe worksheet
 
