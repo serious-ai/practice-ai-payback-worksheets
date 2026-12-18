@@ -14,7 +14,7 @@ One row per code pair, filled from 12 months of your own Medicare claims.
 | 99213 + subcutaneous debridement (example) | 100 | $93 | $130 | $93 (visit) | $18.60 | $1,860 |
 | Your pair | | | | | | |
 
-The example rows use national rates from MGMA's November 11, 2026 article and a made-up count of 100 pairs. Replace both with yours.
+The example rows use approximate national rates from MGMA's November 11, 2026 article, before the 2027 practice expense changes, and a made-up count of 100 pairs. Replace both with yours.
 
 - **Lower of the two** = the smaller of the visit rate and the procedure rate, at your own locality's 2027 rates.
 - **Cut per pair** = lower of the two x 20%.
