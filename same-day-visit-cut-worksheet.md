@@ -1,6 +1,6 @@
 # Same-day visit cut worksheet
 
-Estimate what Medicare's 2027 modifier 25 payment cut costs your practice, then check that the first payments applied it correctly. The reasoning and the sources are in [What Does Medicare's 2027 Modifier 25 Cut Mean for My Practice?](https://seriousai.partners/what-does-the-2027-modifier-25-cut-mean-for-my-practice/)
+Estimate what Medicare's 2027 modifier 25 payment cut costs your practice, then check that the first payments applied it correctly. The reasoning and the sources are in [What Does Medicare's 2027 Modifier 25 Cut Mean for My Practice?](https://seriousai.partners/what-does-the-modifier-25-cut-mean-for-my-practice/)
 
 Starting January 1, 2027, when an office visit billed with modifier 25 and a procedure with a 0-day global period land on the same patient and day, Medicare pays the highest-paid service at 100% and the second at 80%. In CMS's examples, a third line is paid at 50%.
 
