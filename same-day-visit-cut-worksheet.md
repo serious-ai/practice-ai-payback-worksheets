@@ -45,4 +45,4 @@ A no on any of them is a line to dispute.
 
 ## Limits
 
-This is an estimating aid, not coding, billing, legal or compliance advice. A law signed December 12, 2026 raises most Medicare physician fee schedule payments 2.365% from January 1 through March 31, 2027, so price your pairs at the rates in effect on the date of service. Confirm coding and contract questions with your compliance lead or counsel.
+This is an estimating aid, not coding, billing, legal or compliance advice. A law signed December 12, 2026 raises most Medicare physician fee schedule payments 2.365% from January 1, 2027, and a second law announced as signed on December 29, 2026 (H.R. 2290, section 205) keeps that increase in place until January 1, 2028, so price your pairs at the rates in effect on the date of service. Confirm coding and contract questions with your compliance lead or counsel.

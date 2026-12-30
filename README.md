@@ -19,6 +19,7 @@ Worksheets for AI work outside medical practices live in a sister repo, [ai-impl
 | [same-day-visit-cut-worksheet.md](same-day-visit-cut-worksheet.md) | What will Medicare's 2027 modifier 25 cut cost us, and did the first payments apply it correctly? | [What Does Medicare's 2027 Modifier 25 Cut Mean for My Practice?](https://seriousai.partners/what-does-the-modifier-25-cut-mean-for-my-practice/) |
 | [payer-rate-comparison-worksheet.md](payer-rate-comparison-worksheet.md) | What do an insurer's public files show for similar practices, and what is the gap worth to us a year? | [Can I See My Competitors' Payer Rates?](https://seriousai.partners/can-i-see-my-competitors-payer-rates/) |
 | [medicare-advantage-burden-worksheet.md](medicare-advantage-burden-worksheet.md) | What does each Medicare Advantage plan cost us to collect from, compared with traditional Medicare? | [How Much Harder Is Medicare Advantage Than Traditional Medicare for a Practice?](https://seriousai.partners/how-much-harder-is-medicare-advantage-for-a-practice/) |
+| [open-job-worksheet.md](open-job-worksheet.md) | When someone leaves, how many hours of the job still need a person, and what is the change worth a year? | [How Can a Medical Practice Reduce Staffing Costs Without Layoffs?](https://seriousai.partners/how-can-a-medical-practice-reduce-staffing-costs-without-layoffs/) |
 
 ## How to use the scribe worksheet
 
