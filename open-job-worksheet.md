@@ -4,7 +4,7 @@ When someone leaves your practice, work out how many hours of the job still need
 
 **Hand this to your AI assistant.** Paste this prompt along with the page:
 
-> Walk me through this worksheet for one open job at my practice. Ask me for the job's tasks and weekly hours one at a time. I'll give job titles and totals only, so stop me if I paste patient details or an employee's name. Show the math for each step, then tell me how many hours to refill and which task you're least sure about.
+> Walk me through this worksheet for one open job at my practice. Ask me for the job's tasks and weekly hours one task at a time, and ask whether my hours include the time spent checking the software. Stop me if I paste patient details or an employee's name. Show the math for each step, then tell me how many hours to refill and which task you're least sure about.
 
 Use one sheet per open job. It needs no patient names, no employee names and no chart notes.
 
@@ -12,37 +12,38 @@ Use one sheet per open job. It needs no patient names, no employee names and no 
 
 List what the person did in a normal week. The filled rows are a made-up front desk job.
 
-| Task | A. Hours a week before | B. Where it goes | C. Hours a person still needs, checking included |
-| --- | --- | --- | --- |
-| Phones and scheduling (made-up example) | 16 | Software takes routine calls | 9 |
-| Insurance checks (made-up example) | 8 | Software checks, a person works the exceptions | 3 |
-| Check-in and checkout (made-up example) | 10 | Stays with a person | 10 |
-| Faxes and records (made-up example) | 6 | Software sorts, a person confirms | 4 |
-| **Total (made-up example)** | **40** | | **26** |
-| Your task | | | |
+| Task | A. Hours a week before | B. Where it goes | C. Hours this job still needs | D. Hours a teammate picks up |
+| --- | --- | --- | --- | --- |
+| Phones and scheduling (made-up example) | 16 | Software takes routine calls, the rest stays | 9 | 0 |
+| Insurance checks (made-up example) | 8 | Software checks, the exceptions stay | 3 | 0 |
+| Check-in and checkout (made-up example) | 10 | Stays | 10 | 0 |
+| Faxes and records (made-up example) | 6 | Software sorts, a teammate confirms, filing stays | 2 | 2 |
+| **Total (made-up example)** | **40** | | **24** | **2** |
+| Your task | | | | |
 
 - **A. Hours a week before:** ask the person before they go, or the teammate who covers for them. Log one ordinary week if nobody knows.
-- **B. Where it goes:** stop doing it, give it to software, give it to a teammate, or keep it with a person in this job.
-- **C. Hours a person still needs:** count the time spent checking the software and the time any teammate picks up. Work that moved to somebody else still costs you.
+- **B. Where it goes:** stop doing it, give it to software, give it to a teammate, or keep it in this job. One task can split across several.
+- **C. Hours this job still needs:** include the time spent checking the software.
+- **D. Hours a teammate picks up:** work that moved to somebody else still costs you, so it counts in the math and stays out of the job you post.
 
 ## Part 2: what the change is worth
 
 | Line | Made-up example | Yours |
 | --- | --- | --- |
-| D. Hours to refill (total of C) | 26 | |
-| E. Hours saved a week (total of A minus D) | 14 | |
-| F. Hourly staff cost, wages and benefits | $25 | |
-| G. Staff cost saved a year (E x F x 52) | $18,200 | |
-| H. Software cost a year | $6,000 | |
-| I. Net saving a year (G minus H) | $12,200 | |
+| E. Hours to refill (total of C) | 24 | |
+| F. Hours saved a week (total of A, minus total of C, minus total of D) | 14 | |
+| G. Average hourly staff cost, wages and benefits | $25 | |
+| H. Staff cost saved a year (F x G x 52) | $18,200 | |
+| I. Software cost a year | $6,000 | |
+| J. Net saving a year (H minus I) | $12,200 | |
 
-If I is zero or below, refill the job as it was and look at a different task.
+If J is zero or below, refill the job as it was.
 
 ## Part 3: test it before you commit
 
-1. Fill column C with your best guess on day one.
-2. Run the new split for 60 days, with temporary or part-time cover for the hours left over.
-3. Measure column C again, and refill the measured number instead of the guess.
+1. Fill columns C and D with your best guess on day one.
+2. Run the new split for 60 days, with temporary or part-time cover for the hours in line E.
+3. Measure C and D again, redo Part 2 with the measured hours, and hire to the new line E.
 
 ## Part 4: four signs the work moved instead of shrinking
 
